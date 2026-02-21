@@ -170,14 +170,26 @@
 //2. WHILE LOOP: code ko tab tak ghumao jab tak kaam na pura hojaye...
 //.  We only know the condition but don't know how many iterations
 
-function getnumberFactor(min, max) {
-  return Math.floor(Math.random() * (max - min + 1)) + min;
-}
+// function getnumberFactor(min, max)
+//{
+//   return Math.floor(Math.random() * (max - min + 1)) + min;
+// }
 
-var Filesize = 1024;
-var CurrentFileSize = 0;
+// var Filesize = 1024;
+// var CurrentFileSize = 0;
 
-while (CurrentFileSize < Filesize) {
-  console.log("File ko download krte jao");
-  CurrentFileSize = CurrentFileSize + getnumberFactor(20 , 40);
-}
+// while (CurrentFileSize < Filesize) {
+//   console.log("File ko download krte jao");
+//   CurrentFileSize = CurrentFileSize + 1024;
+// }
+
+// 3. do while loop : always the code will run 1 time anyways . then we go to the conditions .
+// first code then conditions
+
+// var Filesize=1024;
+// var CurrentFileSize=3000;
+// do{
+//   console.log("File ko download krte jao");
+//   CurrentFileSize = CurrentFileSize + 512;
+// } while (CurrentFileSize < Filesize)
+// here even the condition is false , still the code runs "once". hence we say doWhile loop runs code first once always then proceed to the conditions.
